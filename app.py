@@ -128,6 +128,7 @@ def share(token):
     )
 
 BASE_STYLE = """
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
 body {
     background: #000;
@@ -136,7 +137,8 @@ body {
     margin: 0;
 }
 .container {
-    max-width: 420px;
+    max-width: 95%;
+    width: 420px;
     margin: auto;
     padding: 24px;
     text-align: center;
